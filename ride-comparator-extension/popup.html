@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RideCompare India</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo">
+      <div class="logo-icon">🛵</div>
+      <div class="logo-text">Ride<span>Compare</span></div>
+    </div>
+    <div class="badge">INDIA</div>
+  </div>
+
+  <!-- LOCATION INPUTS -->
+  <div class="location-section">
+    <div class="location-row">
+      <div class="dot dot-from"></div>
+      <div class="input-wrap">
+        <input class="loc-input" id="fromInput" type="text" placeholder="Pickup location..." autocomplete="off" />
+        <div class="suggestions-box" id="fromSuggestions"></div>
+      </div>
+      <button class="gps-btn" id="gpsBtn" title="Use my location">📍</button>
+    </div>
+    <div class="connector" style="margin-left:20px;"></div>
+    <div class="location-row">
+      <div class="dot dot-to"></div>
+      <div class="input-wrap">
+        <input class="loc-input" id="toInput" type="text" placeholder="Drop location..." autocomplete="off" />
+        <div class="suggestions-box" id="toSuggestions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DISTANCE BADGE -->
+  <div class="distance-bar" id="distanceBar" style="display:none;">
+    <span id="distanceText"></span>
+    <span id="durationText"></span>
+  </div>
+
+  <!-- RIDE TYPE TABS -->
+  <div class="ride-tabs">
+    <button class="tab-btn active" data-type="car">🚗 Car</button>
+    <button class="tab-btn" data-type="bike">🏍️ Bike</button>
+    <button class="tab-btn" data-type="auto">🛺 Auto</button>
+  </div>
+
+  <!-- COMPARE BUTTON -->
+  <button class="compare-btn" id="compareBtn">⚡ Compare All Prices</button>
+
+  <!-- LOADING -->
+  <div class="loading" id="loadingDiv">
+    <div class="spinner"></div>
+    <p id="loadingText">Getting real distance...</p>
+  </div>
+
+  <!-- EMPTY STATE -->
+  <div class="empty-state" id="emptyState">
+    <div class="empty-icon">🔍</div>
+    <p>Enter pickup &amp; drop locations<br>to compare ride prices</p>
+  </div>
+
+  <!-- RESULTS -->
+  <div class="results" id="resultsDiv">
+    <div class="results-header">
+      <span class="results-title">Live Prices</span>
+      <span class="sort-label" id="sortBtn">Sort by Price ↑</span>
+    </div>
+    <div class="savings-bar" id="savingsBar"></div>
+    <div id="cardsContainer"></div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    Prices are estimates • Always confirm in the app
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
