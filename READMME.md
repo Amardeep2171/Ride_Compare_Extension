@@ -1,0 +1,54 @@
+# 🛵 RideCompare India — Chrome Extension
+
+Compare Uber, Ola, Rapido & Namma Yatri prices side by side. Book the cheapest ride instantly.
+
+---
+---
+## 🎯 How to Use
+
+1. Click the RideCompare icon in Chrome toolbar
+2. Enter **Pickup** location
+3. Enter **Drop** location
+4. Select ride type: Car / Bike / Auto
+5. Click **"Compare All Prices"**
+6. See all 4 platforms side by side
+7. Click **"Book →"** on your preferred platform
+
+---
+
+## ⚙️ How Prices Work (Current Version)
+
+Currently uses **smart mock prices** based on:
+- Distance estimation from location text
+- Each platform's real base fare + per km rates
+- Random surge simulation (25% chance)
+
+**To get real prices:** The content scripts (content_uber.js etc.) are already 
+set up to scrape live prices when user visits those websites. Future versions
+will auto-open tabs and collect real prices.
+
+---
+
+## 🔮 Future Upgrades
+
+- [ ] Auto-open 4 tabs, collect real prices
+- [ ] Google Maps Distance Matrix API integration
+- [ ] Price history graph
+- [ ] Surge alert notifications
+- [ ] Android app (React Native)
+- [ ] Save favourite routes
+
+---
+
+## 📝 Icons Needed
+
+Add these PNG files to the `icons/` folder:
+- `icon16.png` — 16x16 pixels
+- `icon48.png` — 48x48 pixels  
+- `icon128.png` — 128x128 pixels
+
+You can create these at: https://www.canva.com or use any image editor.
+
+---
+
+## 💡 Built by Amardeep | RideCompare India v1.0
