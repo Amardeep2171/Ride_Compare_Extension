@@ -3,25 +3,6 @@
 Compare Uber, Ola, Rapido & Namma Yatri prices side by side. Book the cheapest ride instantly.
 
 ---
-
-## 📁 File Structure
-
-```
-ride-comparator-extension/
-├── manifest.json        ← Extension config (required by Chrome)
-├── popup.html           ← UI shown when you click extension icon
-├── popup.js             ← Price comparison logic & rendering
-├── background.js        ← Background service worker
-├── content_uber.js      ← Scrapes price from Uber website
-├── content_ola.js       ← Scrapes price from Ola website
-├── content_rapido.js    ← Scrapes price from Rapido website
-├── icons/               ← Extension icons (add your own PNG files)
-│   ├── icon16.png
-│   ├── icon48.png
-│   └── icon128.png
-└── README.md
-```
-
 ---
 
 ## 🚀 How to Install in Chrome (Developer Mode)
